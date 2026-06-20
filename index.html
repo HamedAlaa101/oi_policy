@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OI Tawasol Policy | Usage and Privacy</title>
+    <style>
+        :root {
+            --primary-color: #0056b3;
+            --secondary-color: #f8f9fa;
+            --text-dark: #333;
+            --text-light: #555;
+            --border-color: #ddd;
+        }
+
+        body {
+            font-family: 'Arial', Tahoma, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fff;
+            color: var(--text-dark);
+            transition: all 0.3s ease;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 30px;
+            background-color: white;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+            position: relative;
+        }
+
+        h1 {
+            color: var(--primary-color);
+            text-align: center;
+            border-bottom: 3px solid var(--primary-color);
+            padding-bottom: 15px;
+            margin-bottom: 30px; 
+            font-size: 2em;
+        }
+
+        h2 {
+            color: var(--text-dark);
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 8px;
+            margin-top: 25px;
+            font-size: 1.5em;
+        }
+
+        h3 {
+            color: var(--primary-color);
+            margin-top: 20px;
+            font-size: 1.2em;
+        }
+
+        p {
+            line-height: 1.8;
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+        
+        .ar {
+            direction: rtl;
+            text-align: right;
+            font-family: 'Tahoma', 'Arial', sans-serif;
+        }
+
+        .en {
+            direction: ltr;
+            text-align: left;
+            font-family: 'Arial', sans-serif;
+        }
+
+        .lang-switcher {
+            position: absolute;
+            top: 5px;
+            right: 20px;
+            z-index: 10;
+            margin: 10px; 
+        }
+
+        #langToggle {
+            background-color: var(--primary-color);
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            cursor: pointer;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        #langToggle:hover {
+            background-color: #004499;
+        }
+        
+        ul {
+            padding-right: 20px;
+            margin-bottom: 15px;
+        }
+        
+        .ar ul {
+            list-style-type: circle;
+        }
+        .en ul {
+            list-style-type: disc;
+            padding-left: 20px;
+            padding-right: 0;
+        }
+        
+        .ar li {
+            text-align: right;
+            direction: rtl;
+            margin-bottom: 8px;
+        }
+        .en li {
+            text-align: left;
+            direction: ltr;
+            margin-bottom: 8px;
+        }
+        
+        .flag-icon {
+            font-size: 1.2em;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="lang-switcher">
+            <button id="langToggle" onclick="toggleLanguage()">
+                <span id="flagIcon" class="flag-icon"></span>
+                <span id="toggleText"></span>
+            </button>
+        </div>
+
+        <div class="content-group ar-content" style="display: none;">
+            <h1 class="ar">سياسة الاستخدام والخصوصية وشروط الخدمة لتطبيق OI Tawasol</h1>
+            <p class="ar">تاريخ السريان: 3 نوفمبر 2025</p>
+        </div>
+        <div class="content-group en-content">
+            <h1 class="en">Usage Policy, Privacy Policy, and Terms of Service for OI Tawasol Application</h1>
+            <p class="en">Effective Date: November 3, 2025</p>
+        </div>
+
+        <div class="content-group ar-content" style="display: none;">
+            <h2 class="ar">أولاً: سياسة الاستخدام والحفاظ على سرية البيانات (سياسة الخصوصية)</h2>
+        </div>
+        <div class="content-group en-content">
+            <h2 class="en">I: Data Usage and Confidentiality Policy (Privacy Policy)</h2>
+        </div>
+        
+        <div class="content-group ar-content" style="display: none;">
+            <h3 class="ar">1. المقدمة</h3>
+            <p class="ar">مرحباً بك في تطبيق OI Tawasol.</p>
+            <p class="ar">هذه السياسة توضح كيفية جمع واستخدام وحماية المعلومات الشخصية والبيانات الأكاديمية للمستخدمين (الطلاب) عند استخدامهم للتطبيق، الذي تم تطويره لخدمة طلاب معاهد العبور من خلال ربطه بنظام "ابن الهيثم" لإدارة شئون الطلاب ومنصة "الموديل" التعليمية.</p>
+            <p class="ar">باستخدامك للتطبيق، فإنك تقر بموافقتك على سياسة الاستخدام والخصوصية هذه.</p>
+        </div>
+        <div class="content-group en-content">
+            <h3 class="en">1. Introduction</h3>
+            <p class="en">Welcome to the OI Tawasol application.</p>
+            <p class="en">This policy explains how personal information and academic data of users (students) are collected, used, and protected when they use the application, which was developed to serve Obour Institutes students by linking it to the "Ibn Haytham" Student Affairs Management System and the "Moodle" educational platform.</p>
+            <p class="en">By using the application, you acknowledge and agree to this Usage and Privacy Policy.</p>
+        </div>
+        
+        <div class="content-group ar-content" style="display: none;">
+            <h3 class="ar">2. البيانات التي يتم جمعها وكيفية جمعها</h3>
+            <p class="ar">نظرًا لطبيعة التطبيق وربطه بين نظام "ابن الهيثم" ومنصة "الموديل" (Moodle)، يتم جمع أنواع محددة من البيانات:</p>
+            <p class="ar"><strong>بيانات الدخول لنظام ابن الهيثم</strong> (Authentication Data - Ibn Haytham): يتم جمع اسم المستخدم وكلمة المرور الخاصة بحساب الطالب في نظام ابن الهيثم لغرض وحيد هو تسجيل الدخول الآمن والتحقق من الهوية والوصول إلى بياناته الأكاديمية.</p>
+            <p class="ar"><strong>بيانات الدخول لمنصة الموديل</strong> (Authentication Data - Moodle): يتم جمع اسم المستخدم وكلمة المرور الخاصة بحساب الطالب في منصة الموديل (Moodle) لغرض وحيد هو تسجيل الدخول الآمن والوصول إلى المقررات والمحتوى التعليمي.</p>
+            <p class="ar"><strong>البيانات الأكاديمية والمقررات</strong> (Academic & Course Data): يتم جلب وعرض البيانات الأكاديمية من نظام ابن الهيثم، وتشمل: النتائج الدراسية، السجل الأكاديمي، بيانات القيد، بيانات الدفع/المصروفات. يتم جلب وعرض بيانات المقررات من منصة الموديل، وتشمل: الكورسات المسجل بها، المحتوى التعليمي، الإعلانات، ومتابعة الأداء.</p>
+            <p class="ar"><strong>بيانات الإشعارات</strong> (Notification Data): يتم جمع رمز تعريف الجهاز (Device Token) لإرسال الإشعارات الفورية (Push Notifications) المتعلقة بالدراسة والمعهد.</p>
+        </div>
+        <div class="content-group en-content">
+            <h3 class="en">2. Data Collected and Method of Collection</h3>
+            <p class="en">Due to the nature of the application and its linkage between the "Ibn Haytham" system and the "Moodle" platform, specific types of data are collected:</p>
+            <p class="en"><strong>Ibn Haytham System Authentication Data</strong>: The student's username and password for their Ibn Haytham account are collected for the sole purpose of secure login, identity verification, and access to their academic data.</p>
+            <p class="en"><strong>Moodle Platform Authentication Data</strong>: The student's username and password for their Moodle account are collected for the sole purpose of secure login and access to courses and educational content.</p>
+            <p class="en"><strong>Academic & Course Data</strong>: Academic data is retrieved and displayed from the Ibn Haytham system, including: study results, academic record, registration details, and payment/fee information. Course data is retrieved and displayed from the Moodle platform, including: registered courses, educational content, announcements, and performance tracking.</p>
+            <p class="en"><strong>Notification Data</strong>: The Device Token is collected to send immediate Push Notifications related to studies and the Institute.</p>
+        </div>
+
+        <div class="content-group ar-content" style="display: none;">
+            <h3 class="ar">3. الغرض من جمع واستخدام البيانات</h3>
+            <p class="ar">يتم استخدام البيانات المذكورة أعلاه للأغراض التالية:</p>
+            <ul class="ar">
+                <li>التشغيل الأساسي للتطبيق: ربط حساب الطالب بنظام ابن الهيثم والموديل وعرض المعلومات الدراسية والمقررات الخاصة به.</li>
+                <li>تحسين تجربة المستخدم: توفير وصول سهل ومُبسط للمعلومات الأكاديمية والمقررات الدراسية.</li>
+                <li>الإشعارات والتنبيهات: إرسال إشعارات فورية (Push Notifications) ذات صلة بالدراسة والمعهد.</li>
+            </ul>
+        </div>
+        <div class="content-group en-content">
+            <h3 class="en">3. Purpose of Data Collection and Use</h3>
+            <p class="en">The above-mentioned data is used for the following purposes:</p>
+            <ul class="en">
+                <li>Application Core Operation: Linking the student's account to the Ibn Haytham and Moodle systems and displaying their academic information and courses.</li>
+                <li>Enhancing User Experience: Providing easy and simplified access to academic information and study courses.</li>
+                <li>Notifications and Alerts: Sending immediate Push Notifications relevant to studies and the Institute.</li>
+            </ul>
+        </div>
+
+        <div class="content-group ar-content" style="display: none;">
+            <h3 class="ar">4. حماية البيانات وسريتها والوصول إليها</h3>
+            <p class="ar">نحن ملتزمون بحماية سرية وأمن بياناتك بأقصى قدر ممكن، وذلك من خلال:</p>
+            <ul class="ar">
+                <li><strong>التشفير:</strong> يتم تشفير كافة البيانات المنقولة بين جهاز المستخدم والتطبيق والخوادم (بما في ذلك بيانات الدخول لكلا النظامين) باستخدام بروتوكولات أمنية قياسية (مثل SSL/TLS).</li>
+                <li><strong>كلمة المرور:</strong> لا يتم تخزين كلمات المرور الخاصة بنظام ابن الهيثم أو منصة الموديل على خوادم التطبيق بشكل دائم. يتم استخدامها لأغراض التحقق من الهوية فقط.</li>
+                <li><strong>الوصول المقيد:</strong> الوصول إلى البيانات الأكاديمية والشخصية مقصور على:
+                    <ul class="ar" style="list-style-type: circle; margin-top: 5px;">
+                        <li>الطالب صاحب الحساب.</li>
+                        <li>إدارة المعهد والجهات المعنية داخل معاهد العبور لأغراض الإدارة، الدعم الفني، ومتابعة الأداء الأكاديمي.</li>
+                        <li>الجهات الحكومية أو القانونية المختصة في حال طلب ذلك بموجب أمر قضائي أو متطلب قانوني.</li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+        <div class="content-group en-content">
+            <h3 class="en">4. Data Protection, Confidentiality, and Access</h3>
+            <p class="en">We are committed to protecting the confidentiality and security of your data to the maximum extent possible, through:</p>
+            <ul class="en">
+                <li><strong>Encryption:</strong> All data transmitted between the user's device, the application, and the servers (including login data for both systems) is encrypted using standard security protocols (such as SSL/TLS).</li>
+                <li><strong>Password:</strong> Passwords for the Ibn Haytham system or the Moodle platform are not permanently stored on the application's servers. They are used solely for identity verification purposes.</li>
+                <li><strong>Restricted Access:</strong> Access to academic and personal data is restricted to:
+                    <ul class="en" dir="ltr" lang="en" style="list-style-type: disc; margin-top: 5px;">
+                        <li>The account holder (the student).</li>
+                        <li>The Institute's administration and relevant departments within Obour Institutes for purposes of management, technical support, and academic performance tracking.</li>
+                        <li>Competent governmental or legal authorities if requested by a judicial order or legal requirement.</li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+
+        <div class="content-group ar-content" style="display: none;">
+            <h3 class="ar">5. مشاركة البيانات والإفصاح عنها</h3>
+            <p class="ar">نحن لا نبيع أو نؤجر أو نتاجر ببياناتك الشخصية أو الأكاديمية لأي طرف ثالث بغرض التسويق أو الإعلان. قد يتم الإفصاح عن البيانات للجهات المذكورة أعلاه (إدارة المعهد أو الجهات الحكومية) لغرض التحقق أو الامتثال القانوني.</p>
+        </div>
+        <div class="content-group en-content">
+            <h3 class="en">5. Data Sharing and Disclosure</h3>
+            <p class="en">We do not sell, rent, or trade your personal or academic data to any third party for marketing or advertising purposes. Data may be disclosed to the parties mentioned above (Institute administration or governmental authorities) for verification or legal compliance purposes.</p>
+        </div>
+
+        <div class="content-group ar-content" style="display: none;">
+            <h3 class="ar">6. حقوق المستخدم والتواصل</h3>
+            <p class="ar"><strong>حقوق المستخدم (التصحيح):</strong> يتم تصحيح البيانات الأساسية للطالب عن طريق الرجوع إلى شؤون الطلاب في المعهد، وقد تتوفر بعض خيارات التعديل المحدودة داخل نظام ابن الهيثم نفسه.</p>
+            <p class="ar"><strong>التغييرات على السياسة:</strong> يحق للمطورين وإدارة المعهد تغيير سياسة الخصوصية هذه في أي وقت. سيتم إخطار المستخدمين بأي تغييرات جوهرية بأي طريقة متاحة، مثل الإشعارات الداخلية للتطبيق، البريد الإلكتروني، أو الإعلانات داخل قاعات المحاضرات.</p>
+            <p class="ar"><strong>للتواصل والاستفسار:</strong> يمكن التواصل للحصول على الدعم أو الاستفسارات من خلال:</p>
+            <ul class="ar">
+                <li>وحدة تكنولوجيا التعليم.</li>
+                <li>الاتصال بالرقم المختصر: 16308.</li>
+                <li>البريد الإلكتروني الرسمي: info@oi.edu.eg.</li>
+            </ul>
+        </div>
+        <div class="content-group en-content">
+            <h3 class="en">6. User Rights and Contact</h3>
+            <p class="en"><strong>User Rights (Correction):</strong> The student's core data is corrected by referring to the Student Affairs office at the Institute, and some limited modification options may be available within the Ibn Haytham system itself.</p>
+            <p class="en"><strong>Changes to the Policy:</strong> Developers and the Institute's administration reserve the right to change this Privacy Policy at any time. Users will be notified of any substantial changes by any available method, such as in-app notifications, email, or announcements within lecture halls.</p>
+            <p class="en"><strong>For Contact and Inquiries:</strong> Support or inquiries can be addressed through:</p>
+            <ul class="en">
+                <li>Educational Technology Unit.</li>
+                <li>Contact the short number: 16308.</li>
+                <li>Official Email: info@oi.edu.eg.</li>
+            </ul>
+        </div>
+
+        <div class="content-group ar-content" style="display: none;">
+            <h2 class="ar">ثانياً: شروط وأحكام الاستخدام (Terms of Service)</h2>
+        </div>
+        <div class="content-group en-content">
+            <h2 class="en">II: Terms and Conditions of Use (Terms of Service)</h2>
+        </div>
+        
+        <div class="content-group ar-content" style="display: none;">
+            <h3 class="ar">1. القبول والالتزام بالشروط</h3>
+            <p class="ar"><strong>1.1. الغرض من التطبيق:</strong> OI Tawasol هو تطبيق للهاتف المحمول يهدف إلى ربط الطلاب المسجلين في معاهد العبور بنظام "ابن الهيثم" ومنصة "الموديل" لعرض النتائج الدراسية، المقررات، والإشعارات الأكاديمية.</p>
+            <p class="ar"><strong>1.2. الموافقة:</strong> باستخدامك لتطبيق OI Tawasol، فإنك تقر بأنك قد قرأت وفهمت ووافقت على الالتزام بكافة شروط الاستخدام والأحكام وسياسة الخصوصية.</p>
+            <p class="ar"><strong>1.3. الجمهور المستهدف والاستخدام بالنيابة:</strong> يقر المستخدم بأن التطبيق مخصص فقط لطلاب معاهد العبور المسجلين فعلياً، ويُسمح بالاستخدام من قبل من ينوب عن الطالب من الدرجة الأولى (مثل ولي الأمر أو الواصي) أو بموجب حكم محكمة، مع تحملهم مسؤولية الحفاظ على سرية البيانات.</p>
+        </div>
+        <div class="content-group en-content">
+            <h3 class="en">1. Acceptance and Compliance with Terms</h3>
+            <p class="en"><strong>1.1. Purpose of the Application:</strong> OI Tawasol is a mobile application aimed at connecting students registered in Obour Institutes with the "Ibn Haytham" system and the "Moodle" platform to view study results, courses, and academic notifications.</p>
+            <p class="en"><strong>1.2. Agreement:</strong> By using the OI Tawasol application, you acknowledge that you have read, understood, and agreed to be bound by all Terms of Use, Conditions, and the Privacy Policy.</p>
+            <p class="en"><strong>1.3. Target Audience and Use on Behalf:</strong> The user acknowledges that the application is intended only for actively registered students of Obour Institutes. Use is permitted by a first-degree representative of the student (such as a guardian or trustee) or by court order, provided they bear the responsibility for maintaining data confidentiality.</p>
+        </div>
+
+        <div class="content-group ar-content" style="display: none;">
+            <h3 class="ar">2. الحسابات وتسجيل الدخول</h3>
+            <p class="ar"><strong>2.1. أمان الحساب:</strong> المستخدم مسؤول بشكل كامل عن الحفاظ على سرية كلمات المرور الخاصة به لكلا النظامين (ابن الهيثم والموديل). يجب عدم مشاركة بيانات الدخول مع أي طرف ثالث غير من ينوب عنه رسمياً.</p>
+            <p class="ar"><strong>2.2. التعديلات الأكاديمية:</strong> يقر المستخدم بأن التطبيق هو واجهة عرض لهذه البيانات، وأن أي تعديل أو تحديث للبيانات الأساسية يتم فقط من خلال الإجراءات الرسمية في شؤون الطلاب بنظام ابن الهيثم أو من خلال إدارة منصة الموديل.</p>
+        </div>
+        <div class="content-group en-content">
+            <h3 class="en">2. Accounts and Login</h3>
+            <p class="en"><strong>2.1. Account Security:</strong> The user is fully responsible for maintaining the confidentiality of their passwords for both systems (Ibn Haytham and Moodle). Login credentials must not be shared with any third party other than their official representative.</p>
+            <p class="en"><strong>2.2. Academic Amendments:</strong> The user acknowledges that the application is a display interface for this data, and that any modification or update to core data is done only through official procedures in Student Affairs within the Ibn Haytham system or through the Moodle platform administration.</p>
+        </div>
+
+        <div class="content-group ar-content" style="display: none;">
+            <h3 class="ar">3. حقوق الملكية الفكرية والاستخدام</h3>
+            <p class="ar"><strong>3.1. الملكية الفكرية:</strong> جميع محتويات التطبيق، بما في ذلك التصميم، النصوص، الرسوم، الأكواد البرمجية والبرامج (تطبيق OI Tawasol)، هي ملك للمطورين و/أو إدارة معاهد العبور، وجميع الحقوق محفوظة.</p>
+            <p class="ar"><strong>3.2. الاستخدام المحظور:</strong> يُمنع المستخدم من القيام بأي مما يلي: محاولة الوصول غير المصرح به أو اختراق أي جزء من التطبيق أو الخوادم أو الأنظمة الأساسية المرتبطة (ابن الهيثم/الموديل). استخدام التطبيق لأغراض غير قانونية أو غير أخلاقية.</p>
+        </div>
+        <div class="content-group en-content">
+            <h3 class="en">3. Intellectual Property Rights and Usage</h3>
+            <p class="en"><strong>3.1. Intellectual Property:</strong> All content of the application, including the design, texts, graphics, code, and software (OI Tawasol application), is the property of the developers and/or the administration of Obour Institutes, and all rights are reserved.</p>
+            <p class="en"><strong>3.2. Prohibited Use:</strong> The user is prohibited from doing any of the following: Attempting unauthorized access or hacking any part of the application, servers, or associated core systems (Ibn Haytham/Moodle). Using the application for illegal or unethical purposes.</p>
+        </div>
+
+        <div class="content-group ar-content" style="display: none;">
+            <h3 class="ar">4. إخلاء المسؤولية وحدودها</h3>
+            <p class="ar"><strong>4.1. إخلاء مسؤولية البيانات:</strong> يوفر التطبيق البيانات "كما هي" (As Is) وكما يتم جلبها من نظام ابن الهيثم والموديل. لا يقدم المطورون أي ضمانات بشأن دقة أو اكتمال البيانات المعروضة. يجب الرجوع دائماً إلى المصادر الرسمية في معاهد العبور للتحقق من أي معلومة هامة.</p>
+            <p class="ar"><strong>4.2. حدود المسؤولية:</strong> لن يكون المطورون أو إدارة المعهد مسؤولين عن أي أضرار مباشرة أو غير مباشرة أو تبعية ناتجة عن استخدام أو عدم القدرة على استخدام التطبيق.</p>
+            <p class="ar"><strong>4.3. إنهاء الاستخدام:</strong> يحق للمطورين أو إدارة المعهد إنهاء أو تعليق وصول المستخدم إلى التطبيق في أي وقت ودون إشعار مسبق إذا تم انتهاك شروط الاستخدام هذه.</p>
+        </div>
+        <div class="content-group en-content">
+            <h3 class="en">4. Disclaimer and Limits of Liability</h3>
+            <p class="en"><strong>4.1. Data Disclaimer:</strong> The application provides data "As Is" and as it is retrieved from the Ibn Haytham and Moodle systems. The developers offer no guarantees regarding the accuracy or completeness of the displayed data. Reference must always be made to the official sources at Obour Institutes to verify any important information.</p>
+            <p class="en"><strong>4.2. Limits of Liability:</strong> Developers or the Institute's administration shall not be liable for any direct, indirect, or consequential damages resulting from the use or inability to use the application.</p>
+            <p class="en"><strong>4.3. Termination of Use:</strong> Developers or the Institute's administration reserve the right to terminate or suspend user access to the application at any time and without prior notice if these Terms of Use are violated.</p>
+        </div>
+
+        <div class="content-group ar-content" style="display: none;">
+            <h3 class="ar">5. أحكام عامة</h3>
+            <p class="ar"><strong>التعديلات على الشروط:</strong> يحق للمطورين أو إدارة المعهد تحديث أو تغيير شروط وأحكام الاستخدام هذه في أي وقت. سيتم إخطار المستخدمين بأي تغييرات جوهرية بأي طريقة يراها المعهد مناسبة.</p>
+            <p class="ar"><strong>للتواصل والاستفسار:</strong> من خلال قنوات التواصل المذكورة في الفقرة (6) من سياسة الخصوصية.</p>
+        </div>
+        <div class="content-group en-content">
+            <h3 class="en">5. General Provisions</h3>
+            <p class="en"><strong>Amendments to Terms:</strong> Developers or the Institute's administration reserve the right to update or change these Terms and Conditions of Use at any time. Users will be notified of any substantial changes by any method the Institute deems appropriate.</p>
+            <p class="en"><strong>For Contact and Inquiries:</strong> Through the communication channels mentioned in paragraph (6) of the Privacy Policy.</p>
+        </div>
+
+    </div>
+
+    <script>
+        let currentLang = 'en';
+        const arContents = document.querySelectorAll('.ar-content');
+        const enContents = document.querySelectorAll('.en-content');
+        const toggleText = document.getElementById('toggleText');
+        const flagIcon = document.getElementById('flagIcon');
+        const htmlElement = document.documentElement;
+
+        function updateUI() {
+            if (currentLang === 'en') {
+                arContents.forEach(el => el.style.display = 'none');
+                enContents.forEach(el => el.style.display = 'block');
+                
+                toggleText.textContent = 'عرض باللغة العربية';
+                flagIcon.textContent = '🇪🇬';
+                
+                htmlElement.setAttribute('lang', 'en');
+                htmlElement.setAttribute('dir', 'ltr');
+                document.title = 'OI Tawasol Policy | Usage and Privacy';
+            } else {
+                arContents.forEach(el => el.style.display = 'block');
+                enContents.forEach(el => el.style.display = 'none');
+                
+                toggleText.textContent = 'View in English';
+                flagIcon.textContent = '🇬🇧';
+                
+                htmlElement.setAttribute('lang', 'ar');
+                htmlElement.setAttribute('dir', 'rtl');
+                document.title = 'سياسة الاستخدام والخصوصية وشروط الخدمة لتطبيق OI Tawasol';
+            }
+        }
+
+        function toggleLanguage() {
+            currentLang = (currentLang === 'en') ? 'ar' : 'en';
+            updateUI();
+        }
+
+        document.addEventListener('DOMContentLoaded', updateUI);
+    </script>
+</body>
+</html>
